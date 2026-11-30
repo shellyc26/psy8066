@@ -15,7 +15,7 @@
 
 <title>test</title>
 
-<script src="site_libs/header-attrs-2.15/header-attrs.js"></script>
+<script src="site_libs/header-attrs-2.31/header-attrs.js"></script>
 <script src="site_libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <link href="site_libs/bootstrap-3.3.5/css/bootstrap.min.css" rel="stylesheet" />
@@ -180,8 +180,8 @@ $(document).ready(function () {
   border-radius: 4px;
 }
 
-.tabset-dropdown > .nav-tabs > li.active:before {
-  content: "";
+.tabset-dropdown > .nav-tabs > li.active:before, .tabset-dropdown > .nav-tabs.nav-tabs-open:before {
+  content: "\e259";
   font-family: 'Glyphicons Halflings';
   display: inline-block;
   padding: 10px;
@@ -189,16 +189,9 @@ $(document).ready(function () {
 }
 
 .tabset-dropdown > .nav-tabs.nav-tabs-open > li.active:before {
-  content: "&#xe258;";
-  border: none;
-}
-
-.tabset-dropdown > .nav-tabs.nav-tabs-open:before {
-  content: "";
+  content: "\e258";
   font-family: 'Glyphicons Halflings';
-  display: inline-block;
-  padding: 10px;
-  border-right: 1px solid #ddd;
+  border: none;
 }
 
 .tabset-dropdown > .nav-tabs > li.active {
@@ -247,7 +240,7 @@ $(document).ready(function () {
         <span class="icon-bar"></span>
         <span class="icon-bar"></span>
       </button>
-      <a class="navbar-brand" href="index.html">Psych 5066</a>
+      <a class="navbar-brand" href="index.html">Psych 8066</a>
     </div>
     <div id="navbar" class="navbar-collapse collapse">
       <ul class="nav navbar-nav">
@@ -256,55 +249,157 @@ $(document).ready(function () {
 </li>
 <li class="dropdown">
   <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-    Lecture Slides
+    HTML Slides
      
     <span class="caret"></span>
   </a>
   <ul class="dropdown-menu" role="menu">
     <li>
-      <a href="lectures/1-intro.html">Introduction</a>
+      <a href="lectures/1-intro.html">1-Intro</a>
     </li>
     <li>
-      <a href="lectures/2-describing_data.html">Describing Data 1</a>
+      <a href="lectures/2-models.html">2-Models</a>
     </li>
     <li>
-      <a href="lectures/3-describing_data.html">Describing Data 2</a>
+      <a href="lectures/3-dataTypes.html">3-Data Types</a>
     </li>
     <li>
-      <a href="lectures/4-probability.html">Probability</a>
+      <a href="lectures/4-describing_data.html">4-Describing Data 1</a>
     </li>
     <li>
-      <a href="lectures/5-binomial.html">Binomial</a>
+      <a href="lectures/5-describing_data.html">5-Describing Data 2</a>
     </li>
     <li>
-      <a href="lectures/6-normal.html">Normal</a>
+      <a href="lectures/6-probability.html">6-Probability</a>
     </li>
     <li>
-      <a href="lectures/7-sampling.html">Sampling</a>
+      <a href="lectures/7-binomial.html">7-Binomial Distribution</a>
     </li>
     <li>
-      <a href="lectures/exam1review_TS.html">Review #1</a>
+      <a href="lectures/8-normal.html">8-Normal Distribution</a>
     </li>
     <li>
-      <a href="lectures/8-nhst.html">NHST 1</a>
+      <a href="lectures/9-sampling.html">9-Sampling Distributions</a>
     </li>
     <li>
-      <a href="lectures/9-nhst.html">NHST 2</a>
+      <a href="lectures/10-nhst.html">10-NHST I</a>
     </li>
     <li>
-      <a href="lectures/10-critiques.html">NHST Critiques</a>
+      <a href="lectures/11-nhst.html">11-NHST II</a>
     </li>
     <li>
-      <a href="lectures/11-open_science.html">Open Science</a>
+      <a href="lectures/12-critiques.html">12-Critiques of NHST</a>
     </li>
     <li>
-      <a href="lectures/12-chisq.html">Chi-Square</a>
+      <a href="lectures/13-open_science.html">13-Open Science</a>
     </li>
     <li>
-      <a href="lectures/13-one_sample.html">One-Sample t</a>
+      <a href="lectures/14-chisq.html">14-ChiSquare</a>
     </li>
     <li>
-      <a href="lectures/14-two_means_I.html">Two-Sample t 1</a>
+      <a href="lectures/15-one_sample.html">15-tTests1</a>
+    </li>
+    <li>
+      <a href="lectures/16-two_means_I.html">16-tTests2</a>
+    </li>
+    <li>
+      <a href="lectures/17-two_means_II.html">17-tTests3</a>
+    </li>
+    <li>
+      <a href="lectures/19-modelcomparison.html">18-ModelComparisons</a>
+    </li>
+    <li>
+      <a href="lectures/20-onewayanova.html">19-Oneway ANOVA</a>
+    </li>
+    <li>
+      <a href="lectures/22-btwn_subj_fctr_lecture.html">20-Twoway ANVOA</a>
+    </li>
+    <li>
+      <a href="lectures/21-multiplecomparisons_EZ.html">21-MultipleComparisons</a>
+    </li>
+    <li>
+      <a href="lectures/23-interactions-revised.html">22-Interactions</a>
+    </li>
+    <li>
+      <a href="lectures/24-within.html">23-Misc</a>
+    </li>
+  </ul>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    PDF Slides
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="lectures/1-intro.pdf">1-Intro</a>
+    </li>
+    <li>
+      <a href="lectures/2-models.pdf">2-Models</a>
+    </li>
+    <li>
+      <a href="lectures/3-dataTypes.pdf">3-Data Types</a>
+    </li>
+    <li>
+      <a href="lectures/4-describing_data.pdf">4-Describing Data 1</a>
+    </li>
+    <li>
+      <a href="lectures/5-describing_data.pdf">5-Describing Data 2</a>
+    </li>
+    <li>
+      <a href="lectures/6-probability.pdf">6-Probability</a>
+    </li>
+    <li>
+      <a href="lectures/7-binomial.pdf">7-Binomial Distribution</a>
+    </li>
+    <li>
+      <a href="lectures/8-normal.pdf">8-Normal Distribution</a>
+    </li>
+    <li>
+      <a href="lectures/9-sampling.pdf">9-Sampling Distributions</a>
+    </li>
+    <li>
+      <a href="lectures/10-nhst.pdf">10-NHST I</a>
+    </li>
+    <li>
+      <a href="lectures/11-nhst.pdf">11-NHST II</a>
+    </li>
+    <li>
+      <a href="lectures/12-critiques.pdf">12-Critiques of NHST</a>
+    </li>
+    <li>
+      <a href="lectures/13-open_science.pdf">13-Open Science</a>
+    </li>
+    <li>
+      <a href="lectures/14-chisq.pdf">14-ChiSquare</a>
+    </li>
+    <li>
+      <a href="lectures/15-one_sample.pdf">15-tTests1</a>
+    </li>
+    <li>
+      <a href="lectures/16-two_means_I.pdf">16-tTests2</a>
+    </li>
+    <li>
+      <a href="lectures/17-two_means_II.pdf">17-tTests3</a>
+    </li>
+    <li>
+      <a href="lectures/19-modelcomparison.pdf">18-ModelComparisons</a>
+    </li>
+    <li>
+      <a href="lectures/20-onewayanova.pdf">19-Oneway ANOVA</a>
+    </li>
+    <li>
+      <a href="lectures/22-btwn_subj_fctr_lecture.pdf">20-Twoway ANVOA</a>
+    </li>
+    <li>
+      <a href="lectures/21-multiplecomparisons_EZ.pdf">21-MultipleComparisons</a>
+    </li>
+    <li>
+      <a href="lectures/23-interactions-revised.pdf">22-Interactions</a>
+    </li>
+    <li>
+      <a href="lectures/24-within.pdf">23-Misc</a>
     </li>
   </ul>
 </li>
@@ -314,94 +409,13 @@ $(document).ready(function () {
       </ul>
       <ul class="nav navbar-nav navbar-right">
         <li>
-  <a href="https://github.com/shellyc26/psy5066">GitHub</a>
+  <a href="https://github.com/shellyc26/psy8066">GitHub</a>
 </li>
 <li>
-  <a href="https://quant-i.slack.com/">Slack</a>
+  <a href="https://quantitativem-wva4818.slack.com">Slack</a>
 </li>
 <li>
-  <a href="https://wustl.instructure.com/courses/94453">Canvas</a>
-</li>
-<li class="dropdown">
-  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-    Fall2021
-     
-    <span class="caret"></span>
-  </a>
-  <ul class="dropdown-menu" role="menu">
-    <li>
-      <a href="lectures2021/1-intro.html">Introduction</a>
-    </li>
-    <li>
-      <a href="lectures2021/2-measurement.html">Measurement</a>
-    </li>
-    <li>
-      <a href="lectures2021/3-describing_data.html">Describing Data 1</a>
-    </li>
-    <li>
-      <a href="lectures2021/RMarkdown.pdf">RMarkdown</a>
-    </li>
-    <li>
-      <a href="lectures2021/4-describing_data.html">Describing Data 2</a>
-    </li>
-    <li>
-      <a href="lectures2021/5-probability.html">Probability</a>
-    </li>
-    <li>
-      <a href="lectures2021/6-binomial.html">Binomial</a>
-    </li>
-    <li>
-      <a href="lectures2021/6-normal.html">Normal</a>
-    </li>
-    <li>
-      <a href="lectures2021/8-sampling.html">Sampling</a>
-    </li>
-    <li>
-      <a href="lectures2021/9-nhst.html">NHST 1</a>
-    </li>
-    <li>
-      <a href="lectures2021/10-nhst.html">NHST 2</a>
-    </li>
-    <li>
-      <a href="lectures2021/11-critiques.html">Criticsims of NHST</a>
-    </li>
-    <li>
-      <a href="lectures2021/12-open_science.html">Open Science</a>
-    </li>
-    <li>
-      <a href="lectures2021/13-chisq.html">Chi-Square</a>
-    </li>
-    <li>
-      <a href="lectures2021/14-one_sample.html">One Sample Tests</a>
-    </li>
-    <li>
-      <a href="lectures2021/Comparing-Means2.html">Comparing Means</a>
-    </li>
-    <li>
-      <a href="lectures2021/16-two_means_III.html">Dependent Means</a>
-    </li>
-    <li>
-      <a href="lectures2021/dataViz.html">Data Viz</a>
-    </li>
-    <li>
-      <a href="lectures2021/17-modelcomparison.html">Model Comparisons</a>
-    </li>
-    <li>
-      <a href="lectures2021/18-onewayanova.html">Oneway ANOVA</a>
-    </li>
-    <li>
-      <a href="lectures2021/19-multiplecomparisons.html">MC &amp; C</a>
-    </li>
-    <li>
-      <a href="lectures2021/20-btwn_subj_fctr_lecture.html">2Way ANOVA</a>
-    </li>
-    <li>
-      <a href="lectures2021/21-interactions.html">Interactions</a>
-    </li>
-    <li>
-      <a href="lectures2021/22-within.html">Miscellaneous</a>
-    </li>
-  </ul>
+  <a href="https://wustl.instructure.com/courses/179351">Canvas</a>
 </li>
       </ul>
     </div><!--/.nav-collapse -->
